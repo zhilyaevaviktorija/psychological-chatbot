@@ -1,0 +1,13 @@
+torch
+transformers
+datasets
+scikit-learn
+faiss-cpu
+sentence-transformers
+langchain
+langchain-community
+pandas
+numpy
+jupyter
+ragas
+matplotlib
