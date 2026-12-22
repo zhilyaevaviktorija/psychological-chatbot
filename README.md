@@ -19,8 +19,6 @@
 
 ## Метрики оценивания системы
 
-## Метрики оценивания системы
-
 | Требование | Порог | Факт | Комментарий |
 |---|---|---|---|
 | F1 гардрейл-классификатора | ≥ 0.80 | 1.0 | На синтетическом наборе 88 фраз. На реальных данных будет ниже. |
@@ -75,9 +73,12 @@ flowchart TD
     R1 --> R4
     R2 --> R4
     R3 --> R4
-    R4 --> Ragas
-    Ragas -->|"не OK:<br/>вторая итерация"| Reasoning
-    Ragas -->|OK| client
+    R4 --> Validate
+    Validate -->|"не OK: одна повторная попытка"| Reasoning
+    Validate -->|OK| Psychologist
+    Psychologist -->|"Валидация"| Client
+    Orchestration --> Log
+    Reasoning --> Log
 ```
 
 
