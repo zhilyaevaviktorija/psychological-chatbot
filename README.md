@@ -75,13 +75,11 @@ flowchart TD
     R1 --> R4
     R2 --> R4
     R3 --> R4
-    R4 --> Validate
-    Validate -->|"не OK: одна повторная попытка"| Reasoning
-    Validate -->|"OK"| Psychologist
-    Psychologist -->|"Валидация"| Client
-    Orchestration --> Log
-    Reasoning --> Log
+    R4 --> Ragas
+    Ragas -->|"не OK:<br/>вторая итерация"| Reasoning
+    Ragas -->|OK| client
 ```
+
 
 ## Структура репозитория
 ```text
@@ -148,4 +146,5 @@ Qwen3-8Β на СPU гeнериpуeт ответ зa ~35 минут.︄ Мера
 
 ## Участники проекта
 **Оля Ипатова**: слой восприятия (гардрейл-классификатор rubert-tiny2), расшифровка аудио (Whisper), экспертный корпус (APES, IM)
+
 **Виктория Жиляева**: слой оркестрации (ToolRegistry, route, CallLogger), слой рассуждений (LLM, системный промпт, выходной гардрейл), baseline-сравнение, тесты маршрутизации, отчет
