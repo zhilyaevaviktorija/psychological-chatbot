@@ -1,0 +1,2 @@
+{"step": "orchestration", "topic": "раздражение", "tools_called": ["rag", "recent", "past_states"], "latency_sec": 19.65, "ts": 1797936230.2451313}
+{"step": "orchestration", "topic": "раздражение", "tools_called": ["rag", "recent", "past_states"], "latency_sec": 44.89, "ts": 1797937670.8250706}
