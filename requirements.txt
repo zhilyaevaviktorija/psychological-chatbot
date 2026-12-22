@@ -1,13 +1,24 @@
+# Core
 torch
 transformers
-datasets
 scikit-learn
-faiss-cpu
-sentence-transformers
-langchain
-langchain-community
-pandas
 numpy
+pandas
+
+# Embeddings and RAG
+sentence-transformers
+faiss-cpu
+
+# LLM inference
+accelerate
+bitsandbytes
+llama-cpp-python
+
+# Audio (optional)
+faster-whisper
+
+# Utilities
+threadpoolctl
+python-dotenv
 jupyter
-ragas
 matplotlib

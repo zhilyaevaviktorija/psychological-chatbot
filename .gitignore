@@ -1,19 +1,39 @@
+# Python
 __pycache__/
 *.pyc
 *.pyo
-.env
-.venv/
-venv/
 *.egg-info/
 dist/
 build/
+.venv/
+venv/
+
+# Jupyter
 .ipynb_checkpoints/
+
+# Environment
+.env
+
+# OS
+.DS_Store
+
+# Models and weights
 models/
 weights/
 *.pt
 *.bin
 *.safetensors
+*.gguf
+
+# Data (raw and processed)
 data/raw/
 data/*.csv
 data/*.jsonl
-.DS_Store
+data/*.npz
+data/*.xlsx
+
+# Logs
+logs/
+
+# HuggingFace cache
+.cache/44.89 сек CPU; ~25 сек GPU T4
